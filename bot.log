@@ -1,0 +1,41 @@
+2026-12-11 03:26:40,091 - Bot started
+2026-12-11 03:26:42,030 - User 5945438536 used the menu
+2026-12-11 03:26:58,017 - User 8713847454 started the bot
+2026-12-11 03:26:59,675 - User 8713847454 used the menu
+2026-12-11 03:27:00,777 - User 8713847454 pressed button: یوگا
+2026-12-11 03:27:02,326 - User 8713847454 pressed button: class: 1
+2026-12-11 03:27:03,978 - User 8713847454 pressed button: ثبت نام
+2026-12-11 03:27:07,464 - User 8713847454 sent their full name
+2026-12-11 03:27:09,615 - User 8713847454 sent their address
+2026-12-11 03:27:11,147 - User 8713847454 sent their phone number
+2026-12-11 03:27:15,855 - User 8713847454 sent a photo
+2026-12-11 03:27:16,709 - Receipt received from user 8713847454
+2026-12-11 03:27:25,277 - User 9261573613 pressed button: not_approved:8713847454
+2026-12-11 03:27:25,383 - Receipt rejected for user 8713847454
+2026-12-11 03:27:38,076 - User 8713847454 used the menu
+2026-12-11 03:27:39,611 - User 8713847454 pressed button: تردمیل
+2026-12-11 03:27:41,045 - User 8713847454 pressed button: sub: 1
+2026-12-11 03:27:42,477 - User 8713847454 pressed button: ثبت نام
+2026-12-11 03:27:47,805 - User 8713847454 sent a photo
+2026-12-11 03:27:48,629 - Receipt received from user 8713847454
+2026-12-11 03:28:03,781 - User 9261573613 pressed button: not_approved:8713847454
+2026-12-11 03:28:03,879 - Receipt rejected for user 8713847454
+2026-12-11 03:28:09,002 - User 8713847454 started the bot
+2026-12-11 03:28:10,435 - User 8713847454 used the menu
+2026-12-11 03:28:12,483 - User 8713847454 pressed button: تردمیل
+2026-12-11 03:28:14,019 - User 8713847454 pressed button: sub: 1
+2026-12-11 03:28:15,862 - User 8713847454 pressed button: ثبت نام
+2026-12-11 03:28:20,574 - User 8713847454 sent a photo
+2026-12-11 03:28:21,149 - Receipt received from user 8713847454
+2026-12-11 03:28:27,433 - User 9261573613 pressed button: تایید:8713847454
+2026-12-11 03:28:27,528 - Receipt approved for user 8713847454
+2026-12-11 03:28:35,274 - User 8713847454 started the bot
+2026-12-11 03:28:36,483 - User 8713847454 used the menu
+2026-12-11 03:28:37,969 - User 8713847454 pressed button: کلاس های من
+2026-12-11 03:28:40,027 - User 8713847454 pressed button: اشتراک های من
+2026-12-11 03:28:40,440 - Infinity polling exception: 2
+2026-12-11 03:28:42,525 - User 8713847454 pressed button: اشتراک های من
+2026-12-11 03:28:43,444 - Infinity polling exception: 2
+2026-12-11 03:28:44,534 - User 8713847454 pressed button: اشتراک های من
+2026-12-11 03:28:46,448 - Infinity polling exception: 2
+2026-12-11 03:30:10,357 - Bot started
